@@ -1,19 +1,37 @@
 # Foundations — DonutSMP Client Website
 
-A responsive multi-page website built with plain HTML, CSS, and JavaScript.
+A responsive multi-page website built with plain HTML, CSS, JavaScript, and a separate JSON module catalog.
 
 ## Pages
 
 - `index.html` — home page
-- `features.html` — searchable feature-category directory
+- `features.html` — searchable module directory with category/risk filters and detail dialogs
 - `downloads.html` — official release information
 - `archive.html` — version history
 - `faq.html` — common questions
 - `credits.html` — project acknowledgements
 
+## Module catalog
+
+Module records live in **`modules.json`**. Each record supports:
+
+- `id`, `name`, `category`
+- `summary`, `description`, `details`
+- `tags`, `version`, `availability`
+- `risk`, `riskNote`, `reviewedOn`
+
+Allowed risk values:
+
+- `unassessed` — no review recorded
+- `allowed` — checked against the stated server rules and review date
+- `review` — uncertain or potentially restricted
+- `restricted` — documented as prohibited by an applicable rule
+
+The current records are sample placeholders. They are not implemented features and all are marked `unassessed`. Risk labels refer to documented server-rule compatibility, not anti-cheat detectability or a guarantee against account penalties. Record the source and date of any real review before changing a module's status.
+
 ## Preview locally
 
-Run a static server from this folder:
+Because the catalog is loaded with fetch, run a local server rather than opening the HTML file directly:
 
 ```bash
 python3 -m http.server 8000
@@ -28,20 +46,19 @@ Then open http://localhost:8000.
 3. Choose the `main` branch and `/ (root)`, then save.
 4. GitHub will display the published URL when deployment completes.
 
-## Project links
-
-The website links to the official repository and releases page:
+## Official project links
 
 - https://github.com/beb703/foundations
 - https://github.com/beb703/foundations/releases
 
-The feature directory currently shows category placeholders. Add confirmed module names and descriptions when the client feature list is ready. Do not publish fake version numbers or download files.
+No real downloadable build or version compatibility has been published yet.
 
 ## Files
 
-- `styles.css` — shared responsive design
-- `script.js` — mobile navigation, feature search/filters, FAQ behavior, and current year
-- `favicon.svg` — Foundations site icon
+- `styles.css` — shared design system and responsive layouts
+- `script.js` — navigation, catalog search/filter/sort, details dialog, and FAQ behavior
+- `modules.json` — editable catalog data
+- `favicon.svg` — site icon
 
 ## Disclaimer
 
