@@ -545,3 +545,28 @@ button { color: inherit; }
   .risk-guide-grid { grid-template-columns: 1fr; }
   .dialog-facts { grid-template-columns: 1fr; }
 }
+
+/* Simplified homepage status panel. */
+.home-hero { grid-template-columns: 1fr .82fr; min-height: 570px; padding-top: 86px; }
+.project-status-panel { position: relative; z-index: 2; max-width: 430px; width: 100%; justify-self: end; padding: 23px; border: 1px solid var(--line-strong); border-radius: 8px; background: linear-gradient(145deg, rgba(20,21,31,.97), rgba(12,13,19,.98)); box-shadow: 0 24px 70px rgba(0,0,0,.24); }
+.status-panel-head { display: flex; justify-content: space-between; gap: 10px; padding-bottom: 13px; border-bottom: 1px solid var(--line); color: #858290; font-family: var(--mono); font-size: 7px; letter-spacing: .12em; }
+.status-panel-head span:last-child { color: #aaa5b5; }
+.status-panel-brand { width: 48px; height: 48px; margin-top: 24px; display: grid; place-items: center; border: 1px solid rgba(172,145,255,.25); border-radius: 10px; background: rgba(172,145,255,.1); color: #d2c2ff; font-size: 22px; font-weight: 800; letter-spacing: -2px; }
+.status-panel-brand span { color: white; }
+.project-status-panel h2 { margin: 17px 0 7px; font-size: 24px; letter-spacing: -.05em; }
+.project-status-panel > p { max-width: 330px; margin: 0 0 18px; color: #9b98a5; font-size: 10px; line-height: 1.8; }
+.status-panel-row { display: flex; justify-content: space-between; gap: 12px; padding: 12px 0; border-top: 1px solid var(--line); color: #888594; font-size: 9px; }
+.status-panel-row strong { color: #ddd9e7; font-size: 9px; font-weight: 600; text-align: right; }
+.status-panel-link { display: flex; justify-content: space-between; margin-top: 10px; padding-top: 15px; border-top: 1px solid var(--line); color: #c8b7ff; font-size: 9px; font-weight: 700; }
+.home-hero .hero-scroll { display: none; }
+.home-features .section-heading h2 { margin-top: 13px; }
+.home-features .category-card { min-height: 225px; }
+.home-features .category-art { opacity: .22; }
+.home-hero .hero-copy { max-width: 620px; }
+@media (max-width: 980px) {
+  .home-hero { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 720px) {
+  .home-hero { display: flex; flex-direction: column; align-items: stretch; }
+  .project-status-panel { max-width: none; }
+}
