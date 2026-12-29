@@ -50,6 +50,16 @@
   };
 
   if (search) {
+    // Press / anywhere outside a text field to jump straight to catalog search.
+    document.addEventListener("keydown", (event) => {
+      const target = event.target;
+      const isTyping = target instanceof HTMLElement &&
+        (target.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(target.tagName));
+      if (event.key === "/" && !isTyping && !event.ctrlKey && !event.metaKey && !event.altKey) {
+        event.preventDefault();
+        search.focus();
+      }
+    });
     search.addEventListener("input", updateDirectory);
     search.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
