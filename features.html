@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#08090d">
-  <meta name="description" content="Browse the Foundations feature catalog by category.">
-  <meta property="og:title" content="Features — Foundations">
-  <meta property="og:description" content="Browse the Foundations feature catalog by category.">
+  <meta name="description" content="Explore the Foundations module catalog. Search by name, category, tags, and server-rule risk status.">
+  <meta property="og:title" content="Module Catalog — Foundations">
+  <meta property="og:description" content="Search the Foundations module catalog by category and status.">
   <meta property="og:type" content="website">
-  <title>Features — Foundations</title>
+  <title>Module Catalog — Foundations</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -38,61 +38,121 @@
       </nav>
     </div>
   </header>
-  
-<main class="inner-page">
-  <section class="page-hero container">
-    <div class="breadcrumb"><a href="index.html">HOME</a><span>/</span><span>FEATURES</span></div>
-    <span class="section-kicker">01 / MODULE DIRECTORY</span>
-    <h1>Explore the<br><span class="text-gradient">features.</span></h1>
-    <p class="page-lede">A category-based directory for the Foundations client. Search the catalog or choose a group to explore its place in the project.</p>
-    <div class="page-hero-meta"><span><i class="eyebrow-pulse"></i> CATALOG IN PROGRESS</span><span>4 FEATURE GROUPS</span></div>
-  </section>
-  <section class="container directory-section">
-    <div class="directory-toolbar">
-      <label class="search-box"><span>⌕</span><input type="search" id="feature-search" placeholder="Search categories..." autocomplete="off"><kbd> / </kbd></label>
-      <div class="filter-row" role="group" aria-label="Filter feature categories">
-        <button class="filter-button is-active" type="button" data-filter="all">All categories</button>
-        <button class="filter-button" type="button" data-filter="combat">Combat</button>
-        <button class="filter-button" type="button" data-filter="utility">Utility</button>
-        <button class="filter-button" type="button" data-filter="automation">Automation</button>
-        <button class="filter-button" type="button" data-filter="visuals">Visuals</button>
+
+  <main class="inner-page catalog-page">
+    <section class="page-hero container catalog-hero">
+      <div class="breadcrumb"><a href="index.html">HOME</a><span>/</span><span>FEATURES</span></div>
+      <div class="catalog-hero-grid">
+        <div>
+          <span class="section-kicker">FOUNDATIONS / MODULE INDEX</span>
+          <h1>The module<br><span class="text-gradient">catalog.</span></h1>
+          <p class="page-lede">Every module, organized. Search the directory, narrow it down by category, and open an entry to see its description, compatibility, and review status.</p>
+          <div class="catalog-hero-actions">
+            <a class="button button-primary" href="#module-browser">Browse modules <span>↓</span></a>
+            <a class="catalog-source-link" href="https://github.com/beb703/foundations" target="_blank" rel="noopener noreferrer">Project source ↗</a>
+          </div>
+        </div>
+        <div class="catalog-hero-aside">
+          <div class="catalog-hero-monogram">F<span>.</span></div>
+          <span class="micro-label">CATALOG STATUS</span>
+          <strong>IN DEVELOPMENT</strong>
+          <span class="catalog-aside-note">Sample entries are shown until real modules are documented.</span>
+        </div>
       </div>
+      <div class="catalog-stats" aria-label="Catalog statistics">
+        <div><span class="stat-label">TOTAL ENTRIES</span><strong id="stat-total">—</strong><small>Including placeholders</small></div>
+        <div><span class="stat-label">CATEGORIES</span><strong id="stat-categories">04</strong><small>Directory groups</small></div>
+        <div><span class="stat-label">ASSESSED</span><strong id="stat-assessed">0</strong><small>Verified risk reviews</small></div>
+        <div><span class="stat-label">DATA SOURCE</span><strong class="stat-word">MODULES.JSON</strong><small>Editable catalog data</small></div>
+      </div>
+    </section>
+
+    <section class="container directory-section" id="module-browser">
+      <div class="directory-heading">
+        <div><span class="section-kicker">01 / BROWSE THE DIRECTORY</span><h2>Find your <span class="text-muted">module.</span></h2></div>
+        <div class="directory-live"><span></span> LIVE CATALOG</div>
+      </div>
+
+      <div class="module-toolbar">
+        <label class="module-search">
+          <span class="search-symbol">⌕</span>
+          <input type="search" id="feature-search" placeholder="Search modules, descriptions, or tags..." autocomplete="off" aria-label="Search modules">
+          <kbd>/</kbd>
+        </label>
+        <div class="module-filter-grid">
+          <label class="filter-field"><span>CATEGORY</span><select id="category-filter"><option value="all">All categories</option><option value="combat">Combat</option><option value="utility">Utility</option><option value="automation">Automation</option><option value="visuals">Visuals</option></select></label>
+          <label class="filter-field"><span>RISK STATUS</span><select id="risk-filter"><option value="all">All statuses</option><option value="unassessed">Unassessed</option><option value="allowed">Allowed</option><option value="review">Use at risk</option><option value="restricted">Restricted</option></select></label>
+          <label class="filter-field"><span>SORT BY</span><select id="sort-filter"><option value="featured">Featured</option><option value="name-asc">Name: A–Z</option><option value="name-desc">Name: Z–A</option><option value="category">Category</option></select></label>
+        </div>
+        <div class="toolbar-bottom">
+          <div class="category-tabs" role="group" aria-label="Quick category filters">
+            <button class="category-tab is-active" type="button" data-category-tab="all" aria-pressed="true">All <span id="tab-count-all">—</span></button>
+            <button class="category-tab" type="button" data-category-tab="combat" aria-pressed="false">Combat</button>
+            <button class="category-tab" type="button" data-category-tab="utility" aria-pressed="false">Utility</button>
+            <button class="category-tab" type="button" data-category-tab="automation" aria-pressed="false">Automation</button>
+            <button class="category-tab" type="button" data-category-tab="visuals" aria-pressed="false">Visuals</button>
+          </div>
+          <button class="clear-filters" id="clear-filters" type="button">Reset filters <span>↺</span></button>
+        </div>
+      </div>
+
+      <div class="catalog-results-bar"><span id="results-label">LOADING MODULES…</span><span id="results-count">—</span></div>
+      <div class="module-grid" id="module-grid" aria-live="polite" aria-busy="true">
+        <div class="catalog-loading"><span class="loading-spinner"></span><b>Loading module directory</b><small>Reading the Foundations catalog…</small></div>
+      </div>
+      <div class="catalog-empty" id="catalog-empty" hidden>
+        <span class="empty-symbol">⌕</span><h3>No modules found</h3><p>Try changing your search or resetting the filters.</p>
+        <button class="button button-secondary" id="empty-reset" type="button">Clear all filters</button>
+      </div>
+      <div class="catalog-error" id="catalog-error" hidden>
+        <b>Catalog could not be loaded.</b><span>Check that modules.json is present beside this page and open the site through a web server.</span>
+      </div>
+    </section>
+
+    <section class="container risk-guide-section">
+      <div class="risk-guide-heading">
+        <div><span class="section-kicker">02 / STATUS GUIDE</span><h2>Know the <span class="text-muted">status.</span></h2></div>
+        <p>Risk labels are about documented server-rule compatibility. They are not promises about anti-cheat detection, account safety, or future rule changes.</p>
+      </div>
+      <div class="risk-guide-grid">
+        <article class="risk-guide-card risk-unassessed"><span class="risk-guide-mark">?</span><div><b>Unassessed</b><p>No review has been recorded. This is the status of all current placeholder entries.</p></div></article>
+        <article class="risk-guide-card risk-allowed"><span class="risk-guide-mark">✓</span><div><b>Allowed</b><p>Reviewed against the listed rules and review date. Not a guarantee of future permission.</p></div></article>
+        <article class="risk-guide-card risk-review"><span class="risk-guide-mark">!</span><div><b>Use at risk</b><p>Rules or compatibility are unclear, or the feature may be restricted.</p></div></article>
+        <article class="risk-guide-card risk-restricted"><span class="risk-guide-mark">×</span><div><b>Restricted</b><p>Documented as prohibited by an applicable server rule. Do not use on that server.</p></div></article>
+      </div>
+      <div class="catalog-disclaimer"><span class="info-mark">i</span><p><b>Placeholder data</b><br>Module names and descriptions in this first catalog are sample entries for layout and testing. They do not represent implemented features. All risk statuses are intentionally set to Unassessed.</p></div>
+    </section>
+  </main>
+
+  <dialog class="module-dialog" id="module-dialog" aria-labelledby="detail-title">
+    <div class="dialog-topbar"><span class="dialog-brand"><span>F.</span> FOUNDATIONS / MODULE DETAILS</span><form method="dialog"><button class="dialog-close" aria-label="Close details">×</button></form></div>
+    <div class="dialog-content">
+      <div class="dialog-meta"><span id="detail-category" class="dialog-category">CATEGORY</span><span id="detail-risk" class="risk-badge risk-unassessed">UNASSESSED</span><span id="detail-status" class="placeholder-badge">PLACEHOLDER</span></div>
+      <h2 id="detail-title">Module name</h2>
+      <p id="detail-summary" class="dialog-summary"></p>
+      <div class="dialog-description" id="detail-description"></div>
+      <div class="dialog-facts">
+        <div><span>MODULE ID</span><b id="detail-id">—</b></div>
+        <div><span>MINECRAFT VERSION</span><b id="detail-version">Not specified</b></div>
+        <div><span>LAST REVIEWED</span><b id="detail-reviewed">Not reviewed</b></div>
+        <div><span>AVAILABILITY</span><b id="detail-availability">Placeholder</b></div>
+      </div>
+      <div class="dialog-review"><span class="micro-label">STATUS NOTES</span><p id="detail-risk-note"></p></div>
+      <div class="dialog-tags" id="detail-tags"></div>
     </div>
-    <div class="directory-grid" id="directory-grid">
-      <article class="directory-card" id="combat" data-category="combat" data-search="combat pvp fighting attack">
-        <div class="directory-card-head"><span class="directory-icon icon-violet">✳</span><span class="directory-id">F / 01</span></div><span class="directory-type">FEATURE CATEGORY</span><h2>Combat</h2><p>A dedicated category for combat-oriented modules and their configuration details.</p><div class="directory-card-foot"><span>MODULE DETAILS</span><b>COMING SOON</b></div>
-      </article>
-      <article class="directory-card" id="utility" data-category="utility" data-search="utility quality of life tools">
-        <div class="directory-card-head"><span class="directory-icon icon-blue">⌁</span><span class="directory-id">F / 02</span></div><span class="directory-type">FEATURE CATEGORY</span><h2>Utility</h2><p>Useful tools and quality-of-life features, organized in one easy-to-browse group.</p><div class="directory-card-foot"><span>MODULE DETAILS</span><b>COMING SOON</b></div>
-      </article>
-      <article class="directory-card" id="automation" data-category="automation" data-search="automation workflows macros">
-        <div class="directory-card-head"><span class="directory-icon icon-amber">◌</span><span class="directory-id">F / 03</span></div><span class="directory-type">FEATURE CATEGORY</span><h2>Automation</h2><p>A home for configurable workflows and automation-related modules.</p><div class="directory-card-foot"><span>MODULE DETAILS</span><b>COMING SOON</b></div>
-      </article>
-      <article class="directory-card" id="visuals" data-category="visuals" data-search="visuals esp hud interface rendering">
-        <div class="directory-card-head"><span class="directory-icon icon-green">◇</span><span class="directory-id">F / 04</span></div><span class="directory-type">FEATURE CATEGORY</span><h2>Visuals</h2><p>Visual modules and interface options, collected under one category.</p><div class="directory-card-foot"><span>MODULE DETAILS</span><b>COMING SOON</b></div>
-      </article>
-    </div>
-    <p class="filter-empty" id="filter-empty" hidden>No categories match that search. Try another term.</p>
-    <div class="catalog-disclaimer"><span class="info-mark">i</span><p><b>About this catalog</b><br>These are category placeholders, not a published list of working modules. Exact module names, descriptions, and availability will be added when the client feature set is documented.</p></div>
-  </section>
-</main>
+    <div class="dialog-footer"><span>FOUNDATIONS / CATALOG</span><form method="dialog"><button class="button button-secondary">Close details</button></form></div>
+  </dialog>
+
   <footer class="site-footer">
     <div class="footer-main">
-      <a class="brand footer-brand" href="index.html">
-        <span class="brand-symbol">F<span>.</span></span>
-        <span class="brand-word">FOUNDATIONS<span class="brand-sub">DONUTSMP CLIENT</span></span>
-      </a>
+      <a class="brand footer-brand" href="index.html"><span class="brand-symbol">F<span>.</span></span><span class="brand-word">FOUNDATIONS<span class="brand-sub">DONUTSMP CLIENT</span></span></a>
       <p class="footer-description">An independent Minecraft client project focused on the DonutSMP experience.</p>
       <div class="footer-links">
         <div><span class="footer-label">EXPLORE</span><a href="features.html">Features</a><a href="downloads.html">Downloads</a><a href="archive.html">Archive</a></div>
         <div><span class="footer-label">PROJECT</span><a href="faq.html">FAQ</a><a href="credits.html">Credits</a><a href="https://github.com/beb703/foundations" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© <span data-year></span> FOUNDATIONS</span>
-      <span>NOT AN OFFICIAL DONUTSMP PRODUCT</span>
-      <a href="https://github.com/beb703/foundations" target="_blank" rel="noopener noreferrer">SOURCE ON GITHUB ↗</a>
-    </div>
+    <div class="footer-bottom"><span>© <span data-year></span> FOUNDATIONS</span><span>NOT AN OFFICIAL DONUTSMP PRODUCT</span><a href="https://github.com/beb703/foundations" target="_blank" rel="noopener noreferrer">SOURCE ON GITHUB ↗</a></div>
   </footer>
 </body>
 </html>
