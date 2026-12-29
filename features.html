@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08090d">
+  <meta name="description" content="Browse the Foundations feature catalog by category.">
+  <meta property="og:title" content="Features — Foundations">
+  <meta property="og:description" content="Browse the Foundations feature catalog by category.">
+  <meta property="og:type" content="website">
+  <title>Features — Foundations</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="site-noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="Foundations home">
+        <span class="brand-symbol">F<span>.</span></span>
+        <span class="brand-word">FOUNDATIONS<span class="brand-sub">DONUTSMP CLIENT</span></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link is-active" href="features.html" aria-current="page">Features</a>
+        <a class="nav-link" href="downloads.html">Downloads</a>
+        <a class="nav-link" href="archive.html">Archive</a>
+        <a class="nav-link" href="faq.html">FAQ</a>
+        <a class="nav-link" href="credits.html">Credits</a>
+        <a class="nav-cta" href="downloads.html">Download <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+  
+<main class="inner-page">
+  <section class="page-hero container">
+    <div class="breadcrumb"><a href="index.html">HOME</a><span>/</span><span>FEATURES</span></div>
+    <span class="section-kicker">01 / MODULE DIRECTORY</span>
+    <h1>Explore the<br><span class="text-gradient">features.</span></h1>
+    <p class="page-lede">A category-based directory for the Foundations client. Search the catalog or choose a group to explore its place in the project.</p>
+    <div class="page-hero-meta"><span><i class="eyebrow-pulse"></i> CATALOG IN PROGRESS</span><span>4 FEATURE GROUPS</span></div>
+  </section>
+  <section class="container directory-section">
+    <div class="directory-toolbar">
+      <label class="search-box"><span>⌕</span><input type="search" id="feature-search" placeholder="Search categories..." autocomplete="off"><kbd> / </kbd></label>
+      <div class="filter-row" role="group" aria-label="Filter feature categories">
+        <button class="filter-button is-active" type="button" data-filter="all">All categories</button>
+        <button class="filter-button" type="button" data-filter="combat">Combat</button>
+        <button class="filter-button" type="button" data-filter="utility">Utility</button>
+        <button class="filter-button" type="button" data-filter="automation">Automation</button>
+        <button class="filter-button" type="button" data-filter="visuals">Visuals</button>
+      </div>
+    </div>
+    <div class="directory-grid" id="directory-grid">
+      <article class="directory-card" id="combat" data-category="combat" data-search="combat pvp fighting attack">
+        <div class="directory-card-head"><span class="directory-icon icon-violet">✳</span><span class="directory-id">F / 01</span></div><span class="directory-type">FEATURE CATEGORY</span><h2>Combat</h2><p>A dedicated category for combat-oriented modules and their configuration details.</p><div class="directory-card-foot"><span>MODULE DETAILS</span><b>COMING SOON</b></div>
+      </article>
+      <article class="directory-card" id="utility" data-category="utility" data-search="utility quality of life tools">
+        <div class="directory-card-head"><span class="directory-icon icon-blue">⌁</span><span class="directory-id">F / 02</span></div><span class="directory-type">FEATURE CATEGORY</span><h2>Utility</h2><p>Useful tools and quality-of-life features, organized in one easy-to-browse group.</p><div class="directory-card-foot"><span>MODULE DETAILS</span><b>COMING SOON</b></div>
+      </article>
+      <article class="directory-card" id="automation" data-category="automation" data-search="automation workflows macros">
+        <div class="directory-card-head"><span class="directory-icon icon-amber">◌</span><span class="directory-id">F / 03</span></div><span class="directory-type">FEATURE CATEGORY</span><h2>Automation</h2><p>A home for configurable workflows and automation-related modules.</p><div class="directory-card-foot"><span>MODULE DETAILS</span><b>COMING SOON</b></div>
+      </article>
+      <article class="directory-card" id="visuals" data-category="visuals" data-search="visuals esp hud interface rendering">
+        <div class="directory-card-head"><span class="directory-icon icon-green">◇</span><span class="directory-id">F / 04</span></div><span class="directory-type">FEATURE CATEGORY</span><h2>Visuals</h2><p>Visual modules and interface options, collected under one category.</p><div class="directory-card-foot"><span>MODULE DETAILS</span><b>COMING SOON</b></div>
+      </article>
+    </div>
+    <p class="filter-empty" id="filter-empty" hidden>No categories match that search. Try another term.</p>
+    <div class="catalog-disclaimer"><span class="info-mark">i</span><p><b>About this catalog</b><br>These are category placeholders, not a published list of working modules. Exact module names, descriptions, and availability will be added when the client feature set is documented.</p></div>
+  </section>
+</main>
+  <footer class="site-footer">
+    <div class="footer-main">
+      <a class="brand footer-brand" href="index.html">
+        <span class="brand-symbol">F<span>.</span></span>
+        <span class="brand-word">FOUNDATIONS<span class="brand-sub">DONUTSMP CLIENT</span></span>
+      </a>
+      <p class="footer-description">An independent Minecraft client project focused on the DonutSMP experience.</p>
+      <div class="footer-links">
+        <div><span class="footer-label">EXPLORE</span><a href="features.html">Features</a><a href="downloads.html">Downloads</a><a href="archive.html">Archive</a></div>
+        <div><span class="footer-label">PROJECT</span><a href="faq.html">FAQ</a><a href="credits.html">Credits</a><a href="https://github.com/beb703/foundations" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-year></span> FOUNDATIONS</span>
+      <span>NOT AN OFFICIAL DONUTSMP PRODUCT</span>
+      <a href="https://github.com/beb703/foundations" target="_blank" rel="noopener noreferrer">SOURCE ON GITHUB ↗</a>
+    </div>
+  </footer>
+</body>
+</html>
