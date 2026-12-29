@@ -1,40 +1,48 @@
-# Foundations — DonutSMP Client Site
+# Foundations — DonutSMP Client Website
 
-A responsive, single-page project website built with plain HTML, CSS, and JavaScript. No build tools or package installation are required.
+A responsive multi-page website built with plain HTML, CSS, and JavaScript.
+
+## Pages
+
+- `index.html` — home page
+- `features.html` — searchable feature-category directory
+- `downloads.html` — official release information
+- `archive.html` — version history
+- `faq.html` — common questions
+- `credits.html` — project acknowledgements
 
 ## Preview locally
 
-Open `index.html` in a browser, or run a local static server from this folder:
+Run a static server from this folder:
 
 ```bash
 python3 -m http.server 8000
 ```
 
-Then visit http://localhost:8000.
+Then open http://localhost:8000.
 
 ## Publish with GitHub Pages
 
-1. Open the repository's **Settings → Pages**.
-2. Under **Build and deployment**, select **Deploy from a branch**.
+1. Open repository **Settings → Pages**.
+2. Select **Deploy from a branch**.
 3. Choose the `main` branch and `/ (root)`, then save.
-4. Wait for the Pages deployment to finish. GitHub will show the published URL in the Pages settings.
+4. GitHub will display the published URL when deployment completes.
 
-The repository must have GitHub Pages available for its visibility and account plan.
+## Project links
 
-## Update the project links
+The website links to the official repository and releases page:
 
-The official repository link is currently set to:
+- https://github.com/beb703/foundations
+- https://github.com/beb703/foundations/releases
 
-`https://github.com/beb703/foundations`
-
-When you publish a build, create a GitHub Release. The downloads section already links to the repository's Releases page. Update the copy in `index.html` with the real Minecraft versions, release number, feature names, and community links as they become available.
+The feature directory currently shows category placeholders. Add confirmed module names and descriptions when the client feature list is ready. Do not publish fake version numbers or download files.
 
 ## Files
 
-- `index.html` — page structure and content
-- `styles.css` — responsive design and visual styling
-- `script.js` — mobile navigation, FAQ behavior, and current year
+- `styles.css` — shared responsive design
+- `script.js` — mobile navigation, feature search/filters, FAQ behavior, and current year
+- `favicon.svg` — Foundations site icon
 
-## Note
+## Disclaimer
 
-Foundations is presented as an independent third-party project. It is not affiliated with DonutSMP, Mojang, or Microsoft. Users should review the applicable server rules before using modified clients.
+Foundations is an independent third-party project. It is not affiliated with, endorsed by, or sponsored by DonutSMP, Mojang, or Microsoft. Server rules may restrict modified clients or specific features.
