@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#08090d">
-  <meta name="description" content="Explore the Foundations module catalog. Search by name, category, tags, and server-rule risk status.">
-  <meta property="og:title" content="Module Catalog — Foundations">
-  <meta property="og:description" content="Search the Foundations module catalog by category and status.">
+  <meta name="description" content="Search the Foundations module list by name, category, and risk review status.">
+  <meta property="og:title" content="Features — Foundations">
+  <meta property="og:description" content="Search the Foundations module list by category and status.">
   <meta property="og:type" content="website">
-  <title>Module Catalog — Foundations</title>
+  <title>Features — Foundations</title>
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,45 +44,45 @@
       <div class="breadcrumb"><a href="index.html">HOME</a><span>/</span><span>FEATURES</span></div>
       <div class="catalog-hero-grid">
         <div>
-          <span class="section-kicker">FOUNDATIONS / MODULE INDEX</span>
-          <h1>The module<br><span class="text-gradient">catalog.</span></h1>
-          <p class="page-lede">Every module, organized. Search the directory, narrow it down by category, and open an entry to see its description, compatibility, and review status.</p>
+          <span class="section-kicker">FEATURES</span>
+          <h1>Module<br><span class="text-gradient">list.</span></h1>
+          <p class="page-lede">Search the placeholder entries by name, category, or risk status. Open an entry to see its fields.</p>
           <div class="catalog-hero-actions">
-            <a class="button button-primary" href="#module-browser">Browse modules <span>↓</span></a>
-            <a class="catalog-source-link" href="https://github.com/beb703/foundations" target="_blank" rel="noopener noreferrer">Project source ↗</a>
+            <a class="button button-primary" href="#module-browser">View entries <span>↓</span></a>
+            <a class="catalog-source-link" href="https://github.com/beb703/foundations/blob/main/modules.json" target="_blank" rel="noopener noreferrer">Edit modules.json ↗</a>
           </div>
         </div>
         <div class="catalog-hero-aside">
           <div class="catalog-hero-monogram">F<span>.</span></div>
-          <span class="micro-label">CATALOG STATUS</span>
-          <strong>IN DEVELOPMENT</strong>
-          <span class="catalog-aside-note">Sample entries are shown until real modules are documented.</span>
+          <span class="micro-label">CURRENT DATA</span>
+          <strong>PLACEHOLDERS ONLY</strong>
+          <span class="catalog-aside-note">No real module names or descriptions have been added.</span>
         </div>
       </div>
       <div class="catalog-stats" aria-label="Catalog statistics">
-        <div><span class="stat-label">TOTAL ENTRIES</span><strong id="stat-total">—</strong><small>Including placeholders</small></div>
-        <div><span class="stat-label">CATEGORIES</span><strong id="stat-categories">04</strong><small>Directory groups</small></div>
-        <div><span class="stat-label">ASSESSED</span><strong id="stat-assessed">0</strong><small>Verified risk reviews</small></div>
-        <div><span class="stat-label">DATA SOURCE</span><strong class="stat-word">MODULES.JSON</strong><small>Editable catalog data</small></div>
+        <div><span class="stat-label">ENTRIES</span><strong id="stat-total">—</strong><small>All placeholders</small></div>
+        <div><span class="stat-label">CATEGORIES</span><strong id="stat-categories">04</strong><small>Four groups</small></div>
+        <div><span class="stat-label">RISK REVIEWS</span><strong id="stat-assessed">0</strong><small>None completed</small></div>
+        <div><span class="stat-label">DATA FILE</span><strong class="stat-word">MODULES.JSON</strong><small>Catalog source</small></div>
       </div>
     </section>
 
     <section class="container directory-section" id="module-browser">
       <div class="directory-heading">
-        <div><span class="section-kicker">01 / BROWSE THE DIRECTORY</span><h2>Find your <span class="text-muted">module.</span></h2></div>
-        <div class="directory-live"><span></span> LIVE CATALOG</div>
+        <div><span class="section-kicker">MODULES</span><h2>All entries</h2></div>
+        <div class="directory-live"><span></span> PLACEHOLDER DATA</div>
       </div>
 
       <div class="module-toolbar">
         <label class="module-search">
           <span class="search-symbol">⌕</span>
-          <input type="search" id="feature-search" placeholder="Search modules, descriptions, or tags..." autocomplete="off" aria-label="Search modules">
+          <input type="search" id="feature-search" placeholder="Search names or tags..." autocomplete="off" aria-label="Search modules">
           <kbd>/</kbd>
         </label>
         <div class="module-filter-grid">
           <label class="filter-field"><span>CATEGORY</span><select id="category-filter"><option value="all">All categories</option><option value="combat">Combat</option><option value="utility">Utility</option><option value="automation">Automation</option><option value="visuals">Visuals</option></select></label>
           <label class="filter-field"><span>RISK STATUS</span><select id="risk-filter"><option value="all">All statuses</option><option value="unassessed">Unassessed</option><option value="allowed">Allowed</option><option value="review">Use at risk</option><option value="restricted">Restricted</option></select></label>
-          <label class="filter-field"><span>SORT BY</span><select id="sort-filter"><option value="featured">Featured</option><option value="name-asc">Name: A–Z</option><option value="name-desc">Name: Z–A</option><option value="category">Category</option></select></label>
+          <label class="filter-field"><span>SORT BY</span><select id="sort-filter"><option value="featured">Default order</option><option value="name-asc">Name: A–Z</option><option value="name-desc">Name: Z–A</option><option value="category">Category</option></select></label>
         </div>
         <div class="toolbar-bottom">
           <div class="category-tabs" role="group" aria-label="Quick category filters">
@@ -98,34 +98,34 @@
 
       <div class="catalog-results-bar"><span id="results-label">LOADING MODULES…</span><span id="results-count">—</span></div>
       <div class="module-grid" id="module-grid" aria-live="polite" aria-busy="true">
-        <div class="catalog-loading"><span class="loading-spinner"></span><b>Loading module directory</b><small>Reading the Foundations catalog…</small></div>
+        <div class="catalog-loading"><span class="loading-spinner"></span><b>Loading entries</b><small>Reading modules.json</small></div>
       </div>
       <div class="catalog-empty" id="catalog-empty" hidden>
-        <span class="empty-symbol">⌕</span><h3>No modules found</h3><p>Try changing your search or resetting the filters.</p>
+        <span class="empty-symbol">⌕</span><h3>No matching entries</h3><p>Change the search or reset the filters.</p>
         <button class="button button-secondary" id="empty-reset" type="button">Clear all filters</button>
       </div>
       <div class="catalog-error" id="catalog-error" hidden>
-        <b>Catalog could not be loaded.</b><span>Check that modules.json is present beside this page and open the site through a web server.</span>
+        <b>Could not load modules.json.</b><span>Check the file and reload the page through the website.</span>
       </div>
     </section>
 
     <section class="container risk-guide-section">
       <div class="risk-guide-heading">
-        <div><span class="section-kicker">02 / STATUS GUIDE</span><h2>Know the <span class="text-muted">status.</span></h2></div>
-        <p>Risk labels are about documented server-rule compatibility. They are not promises about anti-cheat detection, account safety, or future rule changes.</p>
+        <div><span class="section-kicker">RISK REVIEW</span><h2>Risk labels</h2></div>
+        <p>Labels describe the available rule review. They do not predict anti-cheat detection or guarantee that a feature is permitted.</p>
       </div>
       <div class="risk-guide-grid">
-        <article class="risk-guide-card risk-unassessed"><span class="risk-guide-mark">?</span><div><b>Unassessed</b><p>No review has been recorded. This is the status of all current placeholder entries.</p></div></article>
-        <article class="risk-guide-card risk-allowed"><span class="risk-guide-mark">✓</span><div><b>Allowed</b><p>Reviewed against the listed rules and review date. Not a guarantee of future permission.</p></div></article>
-        <article class="risk-guide-card risk-review"><span class="risk-guide-mark">!</span><div><b>Use at risk</b><p>Rules or compatibility are unclear, or the feature may be restricted.</p></div></article>
-        <article class="risk-guide-card risk-restricted"><span class="risk-guide-mark">×</span><div><b>Restricted</b><p>Documented as prohibited by an applicable server rule. Do not use on that server.</p></div></article>
+        <article class="risk-guide-card risk-unassessed"><span class="risk-guide-mark">?</span><div><b>Unassessed</b><p>No rule review has been recorded.</p></div></article>
+        <article class="risk-guide-card risk-allowed"><span class="risk-guide-mark">✓</span><div><b>Allowed</b><p>Reviewed against the cited rules on the review date.</p></div></article>
+        <article class="risk-guide-card risk-review"><span class="risk-guide-mark">!</span><div><b>Use at risk</b><p>Permission is unclear or the feature may be restricted.</p></div></article>
+        <article class="risk-guide-card risk-restricted"><span class="risk-guide-mark">×</span><div><b>Restricted</b><p>The reviewed rules prohibit the feature.</p></div></article>
       </div>
-      <div class="catalog-disclaimer"><span class="info-mark">i</span><p><b>Placeholder data</b><br>Module names and descriptions in this first catalog are sample entries for layout and testing. They do not represent implemented features. All risk statuses are intentionally set to Unassessed.</p></div>
+      <div class="catalog-disclaimer"><span class="info-mark">i</span><p><b>These entries are placeholders.</b><br>They do not describe working modules. All entries are Unassessed because no module or server-rule review has been supplied.</p></div>
     </section>
   </main>
 
   <dialog class="module-dialog" id="module-dialog" aria-labelledby="detail-title">
-    <div class="dialog-topbar"><span class="dialog-brand"><span>F.</span> FOUNDATIONS / MODULE DETAILS</span><form method="dialog"><button class="dialog-close" aria-label="Close details">×</button></form></div>
+    <div class="dialog-topbar"><span class="dialog-brand"><span>F.</span> MODULE DETAILS</span><form method="dialog"><button class="dialog-close" aria-label="Close details">×</button></form></div>
     <div class="dialog-content">
       <div class="dialog-meta"><span id="detail-category" class="dialog-category">CATEGORY</span><span id="detail-risk" class="risk-badge risk-unassessed">UNASSESSED</span><span id="detail-status" class="placeholder-badge">PLACEHOLDER</span></div>
       <h2 id="detail-title">Module name</h2>
@@ -137,7 +137,7 @@
         <div><span>LAST REVIEWED</span><b id="detail-reviewed">Not reviewed</b></div>
         <div><span>AVAILABILITY</span><b id="detail-availability">Placeholder</b></div>
       </div>
-      <div class="dialog-review"><span class="micro-label">STATUS NOTES</span><p id="detail-risk-note"></p></div>
+      <div class="dialog-review"><span class="micro-label">RISK NOTES</span><p id="detail-risk-note"></p></div>
       <div class="dialog-tags" id="detail-tags"></div>
     </div>
     <div class="dialog-footer"><span>FOUNDATIONS / CATALOG</span><form method="dialog"><button class="button button-secondary">Close details</button></form></div>
