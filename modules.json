@@ -4,290 +4,274 @@
   "modules": [
     {
       "id": "FND-001",
-      "name": "Combat Module 01",
+      "name": "Combat placeholder 01",
       "category": "combat",
-      "summary": "Placeholder summary — replace with a verified one-line module description.",
-      "description": "This is sample catalog content to demonstrate the Foundations module directory. Replace this paragraph with an accurate explanation of the module's behavior, settings, and intended use before publishing real client information.",
-      "details": "No implementation details have been supplied for this entry yet.",
+      "summary": "Placeholder entry. No module description has been added.",
+      "description": "This entry is only here to show the catalog layout. Replace it with a description of the actual module before publishing.",
+      "details": "No implementation details have been provided.",
       "tags": [
         "combat",
-        "placeholder",
-        "slot-01"
+        "placeholder"
       ],
       "version": "Not specified",
       "availability": "Placeholder",
       "risk": "unassessed",
-      "riskNote": "Not assessed. No rule-compatibility or feature review has been completed for this placeholder.",
+      "riskNote": "Not reviewed.",
       "reviewedOn": null
     },
     {
       "id": "FND-002",
-      "name": "Combat Module 02",
+      "name": "Combat placeholder 02",
       "category": "combat",
-      "summary": "Placeholder summary — replace with a verified one-line module description.",
-      "description": "This is sample catalog content to demonstrate the Foundations module directory. Replace this paragraph with an accurate explanation of the module's behavior, settings, and intended use before publishing real client information.",
-      "details": "No implementation details have been supplied for this entry yet.",
+      "summary": "Placeholder entry. No module description has been added.",
+      "description": "This entry is only here to show the catalog layout. Replace it with a description of the actual module before publishing.",
+      "details": "No implementation details have been provided.",
       "tags": [
         "combat",
-        "placeholder",
-        "slot-02"
+        "placeholder"
       ],
       "version": "Not specified",
       "availability": "Placeholder",
       "risk": "unassessed",
-      "riskNote": "Not assessed. No rule-compatibility or feature review has been completed for this placeholder.",
+      "riskNote": "Not reviewed.",
       "reviewedOn": null
     },
     {
       "id": "FND-003",
-      "name": "Combat Module 03",
+      "name": "Combat placeholder 03",
       "category": "combat",
-      "summary": "Placeholder summary — replace with a verified one-line module description.",
-      "description": "This is sample catalog content to demonstrate the Foundations module directory. Replace this paragraph with an accurate explanation of the module's behavior, settings, and intended use before publishing real client information.",
-      "details": "No implementation details have been supplied for this entry yet.",
+      "summary": "Placeholder entry. No module description has been added.",
+      "description": "This entry is only here to show the catalog layout. Replace it with a description of the actual module before publishing.",
+      "details": "No implementation details have been provided.",
       "tags": [
         "combat",
-        "placeholder",
-        "slot-03"
+        "placeholder"
       ],
       "version": "Not specified",
       "availability": "Placeholder",
       "risk": "unassessed",
-      "riskNote": "Not assessed. No rule-compatibility or feature review has been completed for this placeholder.",
+      "riskNote": "Not reviewed.",
       "reviewedOn": null
     },
     {
       "id": "FND-004",
-      "name": "Combat Module 04",
+      "name": "Combat placeholder 04",
       "category": "combat",
-      "summary": "Placeholder summary — replace with a verified one-line module description.",
-      "description": "This is sample catalog content to demonstrate the Foundations module directory. Replace this paragraph with an accurate explanation of the module's behavior, settings, and intended use before publishing real client information.",
-      "details": "No implementation details have been supplied for this entry yet.",
+      "summary": "Placeholder entry. No module description has been added.",
+      "description": "This entry is only here to show the catalog layout. Replace it with a description of the actual module before publishing.",
+      "details": "No implementation details have been provided.",
       "tags": [
         "combat",
-        "placeholder",
-        "slot-04"
+        "placeholder"
       ],
       "version": "Not specified",
       "availability": "Placeholder",
       "risk": "unassessed",
-      "riskNote": "Not assessed. No rule-compatibility or feature review has been completed for this placeholder.",
+      "riskNote": "Not reviewed.",
       "reviewedOn": null
     },
     {
       "id": "FND-005",
-      "name": "Utility Module 01",
+      "name": "Utility placeholder 01",
       "category": "utility",
-      "summary": "Placeholder summary — replace with a verified one-line module description.",
-      "description": "This is sample catalog content to demonstrate the Foundations module directory. Replace this paragraph with an accurate explanation of the module's behavior, settings, and intended use before publishing real client information.",
-      "details": "No implementation details have been supplied for this entry yet.",
+      "summary": "Placeholder entry. No module description has been added.",
+      "description": "This entry is only here to show the catalog layout. Replace it with a description of the actual module before publishing.",
+      "details": "No implementation details have been provided.",
       "tags": [
         "utility",
-        "placeholder",
-        "slot-01"
+        "placeholder"
       ],
       "version": "Not specified",
       "availability": "Placeholder",
       "risk": "unassessed",
-      "riskNote": "Not assessed. No rule-compatibility or feature review has been completed for this placeholder.",
+      "riskNote": "Not reviewed.",
       "reviewedOn": null
     },
     {
       "id": "FND-006",
-      "name": "Utility Module 02",
+      "name": "Utility placeholder 02",
       "category": "utility",
-      "summary": "Placeholder summary — replace with a verified one-line module description.",
-      "description": "This is sample catalog content to demonstrate the Foundations module directory. Replace this paragraph with an accurate explanation of the module's behavior, settings, and intended use before publishing real client information.",
-      "details": "No implementation details have been supplied for this entry yet.",
+      "summary": "Placeholder entry. No module description has been added.",
+      "description": "This entry is only here to show the catalog layout. Replace it with a description of the actual module before publishing.",
+      "details": "No implementation details have been provided.",
       "tags": [
         "utility",
-        "placeholder",
-        "slot-02"
+        "placeholder"
       ],
       "version": "Not specified",
       "availability": "Placeholder",
       "risk": "unassessed",
-      "riskNote": "Not assessed. No rule-compatibility or feature review has been completed for this placeholder.",
+      "riskNote": "Not reviewed.",
       "reviewedOn": null
     },
     {
       "id": "FND-007",
-      "name": "Utility Module 03",
+      "name": "Utility placeholder 03",
       "category": "utility",
-      "summary": "Placeholder summary — replace with a verified one-line module description.",
-      "description": "This is sample catalog content to demonstrate the Foundations module directory. Replace this paragraph with an accurate explanation of the module's behavior, settings, and intended use before publishing real client information.",
-      "details": "No implementation details have been supplied for this entry yet.",
+      "summary": "Placeholder entry. No module description has been added.",
+      "description": "This entry is only here to show the catalog layout. Replace it with a description of the actual module before publishing.",
+      "details": "No implementation details have been provided.",
       "tags": [
         "utility",
-        "placeholder",
-        "slot-03"
+        "placeholder"
       ],
       "version": "Not specified",
       "availability": "Placeholder",
       "risk": "unassessed",
-      "riskNote": "Not assessed. No rule-compatibility or feature review has been completed for this placeholder.",
+      "riskNote": "Not reviewed.",
       "reviewedOn": null
     },
     {
       "id": "FND-008",
-      "name": "Utility Module 04",
+      "name": "Utility placeholder 04",
       "category": "utility",
-      "summary": "Placeholder summary — replace with a verified one-line module description.",
-      "description": "This is sample catalog content to demonstrate the Foundations module directory. Replace this paragraph with an accurate explanation of the module's behavior, settings, and intended use before publishing real client information.",
-      "details": "No implementation details have been supplied for this entry yet.",
+      "summary": "Placeholder entry. No module description has been added.",
+      "description": "This entry is only here to show the catalog layout. Replace it with a description of the actual module before publishing.",
+      "details": "No implementation details have been provided.",
       "tags": [
         "utility",
-        "placeholder",
-        "slot-04"
+        "placeholder"
       ],
       "version": "Not specified",
       "availability": "Placeholder",
       "risk": "unassessed",
-      "riskNote": "Not assessed. No rule-compatibility or feature review has been completed for this placeholder.",
+      "riskNote": "Not reviewed.",
       "reviewedOn": null
     },
     {
       "id": "FND-009",
-      "name": "Automation Module 01",
+      "name": "Automation placeholder 01",
       "category": "automation",
-      "summary": "Placeholder summary — replace with a verified one-line module description.",
-      "description": "This is sample catalog content to demonstrate the Foundations module directory. Replace this paragraph with an accurate explanation of the module's behavior, settings, and intended use before publishing real client information.",
-      "details": "No implementation details have been supplied for this entry yet.",
+      "summary": "Placeholder entry. No module description has been added.",
+      "description": "This entry is only here to show the catalog layout. Replace it with a description of the actual module before publishing.",
+      "details": "No implementation details have been provided.",
       "tags": [
         "automation",
-        "placeholder",
-        "slot-01"
+        "placeholder"
       ],
       "version": "Not specified",
       "availability": "Placeholder",
       "risk": "unassessed",
-      "riskNote": "Not assessed. No rule-compatibility or feature review has been completed for this placeholder.",
+      "riskNote": "Not reviewed.",
       "reviewedOn": null
     },
     {
       "id": "FND-010",
-      "name": "Automation Module 02",
+      "name": "Automation placeholder 02",
       "category": "automation",
-      "summary": "Placeholder summary — replace with a verified one-line module description.",
-      "description": "This is sample catalog content to demonstrate the Foundations module directory. Replace this paragraph with an accurate explanation of the module's behavior, settings, and intended use before publishing real client information.",
-      "details": "No implementation details have been supplied for this entry yet.",
+      "summary": "Placeholder entry. No module description has been added.",
+      "description": "This entry is only here to show the catalog layout. Replace it with a description of the actual module before publishing.",
+      "details": "No implementation details have been provided.",
       "tags": [
         "automation",
-        "placeholder",
-        "slot-02"
+        "placeholder"
       ],
       "version": "Not specified",
       "availability": "Placeholder",
       "risk": "unassessed",
-      "riskNote": "Not assessed. No rule-compatibility or feature review has been completed for this placeholder.",
+      "riskNote": "Not reviewed.",
       "reviewedOn": null
     },
     {
       "id": "FND-011",
-      "name": "Automation Module 03",
+      "name": "Automation placeholder 03",
       "category": "automation",
-      "summary": "Placeholder summary — replace with a verified one-line module description.",
-      "description": "This is sample catalog content to demonstrate the Foundations module directory. Replace this paragraph with an accurate explanation of the module's behavior, settings, and intended use before publishing real client information.",
-      "details": "No implementation details have been supplied for this entry yet.",
+      "summary": "Placeholder entry. No module description has been added.",
+      "description": "This entry is only here to show the catalog layout. Replace it with a description of the actual module before publishing.",
+      "details": "No implementation details have been provided.",
       "tags": [
         "automation",
-        "placeholder",
-        "slot-03"
+        "placeholder"
       ],
       "version": "Not specified",
       "availability": "Placeholder",
       "risk": "unassessed",
-      "riskNote": "Not assessed. No rule-compatibility or feature review has been completed for this placeholder.",
+      "riskNote": "Not reviewed.",
       "reviewedOn": null
     },
     {
       "id": "FND-012",
-      "name": "Automation Module 04",
+      "name": "Automation placeholder 04",
       "category": "automation",
-      "summary": "Placeholder summary — replace with a verified one-line module description.",
-      "description": "This is sample catalog content to demonstrate the Foundations module directory. Replace this paragraph with an accurate explanation of the module's behavior, settings, and intended use before publishing real client information.",
-      "details": "No implementation details have been supplied for this entry yet.",
+      "summary": "Placeholder entry. No module description has been added.",
+      "description": "This entry is only here to show the catalog layout. Replace it with a description of the actual module before publishing.",
+      "details": "No implementation details have been provided.",
       "tags": [
         "automation",
-        "placeholder",
-        "slot-04"
+        "placeholder"
       ],
       "version": "Not specified",
       "availability": "Placeholder",
       "risk": "unassessed",
-      "riskNote": "Not assessed. No rule-compatibility or feature review has been completed for this placeholder.",
+      "riskNote": "Not reviewed.",
       "reviewedOn": null
     },
     {
       "id": "FND-013",
-      "name": "Visual Module 01",
+      "name": "Visuals placeholder 01",
       "category": "visuals",
-      "summary": "Placeholder summary — replace with a verified one-line module description.",
-      "description": "This is sample catalog content to demonstrate the Foundations module directory. Replace this paragraph with an accurate explanation of the module's behavior, settings, and intended use before publishing real client information.",
-      "details": "No implementation details have been supplied for this entry yet.",
+      "summary": "Placeholder entry. No module description has been added.",
+      "description": "This entry is only here to show the catalog layout. Replace it with a description of the actual module before publishing.",
+      "details": "No implementation details have been provided.",
       "tags": [
         "visuals",
-        "placeholder",
-        "slot-01"
+        "placeholder"
       ],
       "version": "Not specified",
       "availability": "Placeholder",
       "risk": "unassessed",
-      "riskNote": "Not assessed. No rule-compatibility or feature review has been completed for this placeholder.",
+      "riskNote": "Not reviewed.",
       "reviewedOn": null
     },
     {
       "id": "FND-014",
-      "name": "Visual Module 02",
+      "name": "Visuals placeholder 02",
       "category": "visuals",
-      "summary": "Placeholder summary — replace with a verified one-line module description.",
-      "description": "This is sample catalog content to demonstrate the Foundations module directory. Replace this paragraph with an accurate explanation of the module's behavior, settings, and intended use before publishing real client information.",
-      "details": "No implementation details have been supplied for this entry yet.",
+      "summary": "Placeholder entry. No module description has been added.",
+      "description": "This entry is only here to show the catalog layout. Replace it with a description of the actual module before publishing.",
+      "details": "No implementation details have been provided.",
       "tags": [
         "visuals",
-        "placeholder",
-        "slot-02"
+        "placeholder"
       ],
       "version": "Not specified",
       "availability": "Placeholder",
       "risk": "unassessed",
-      "riskNote": "Not assessed. No rule-compatibility or feature review has been completed for this placeholder.",
+      "riskNote": "Not reviewed.",
       "reviewedOn": null
     },
     {
       "id": "FND-015",
-      "name": "Visual Module 03",
+      "name": "Visuals placeholder 03",
       "category": "visuals",
-      "summary": "Placeholder summary — replace with a verified one-line module description.",
-      "description": "This is sample catalog content to demonstrate the Foundations module directory. Replace this paragraph with an accurate explanation of the module's behavior, settings, and intended use before publishing real client information.",
-      "details": "No implementation details have been supplied for this entry yet.",
+      "summary": "Placeholder entry. No module description has been added.",
+      "description": "This entry is only here to show the catalog layout. Replace it with a description of the actual module before publishing.",
+      "details": "No implementation details have been provided.",
       "tags": [
         "visuals",
-        "placeholder",
-        "slot-03"
+        "placeholder"
       ],
       "version": "Not specified",
       "availability": "Placeholder",
       "risk": "unassessed",
-      "riskNote": "Not assessed. No rule-compatibility or feature review has been completed for this placeholder.",
+      "riskNote": "Not reviewed.",
       "reviewedOn": null
     },
     {
       "id": "FND-016",
-      "name": "Visual Module 04",
+      "name": "Visuals placeholder 04",
       "category": "visuals",
-      "summary": "Placeholder summary — replace with a verified one-line module description.",
-      "description": "This is sample catalog content to demonstrate the Foundations module directory. Replace this paragraph with an accurate explanation of the module's behavior, settings, and intended use before publishing real client information.",
-      "details": "No implementation details have been supplied for this entry yet.",
+      "summary": "Placeholder entry. No module description has been added.",
+      "description": "This entry is only here to show the catalog layout. Replace it with a description of the actual module before publishing.",
+      "details": "No implementation details have been provided.",
       "tags": [
         "visuals",
-        "placeholder",
-        "slot-04"
+        "placeholder"
       ],
       "version": "Not specified",
       "availability": "Placeholder",
       "risk": "unassessed",
-      "riskNote": "Not assessed. No rule-compatibility or feature review has been completed for this placeholder.",
+      "riskNote": "Not reviewed.",
       "reviewedOn": null
     }
   ]
